@@ -46,10 +46,12 @@ If the program is invoked as cowthink then the cow will think its message instea
     r: 'Select a random cow',
     l: 'List all cowfiles included in this package.',
     think: 'Think the message instead of saying it aloud.',
+    random: 'Select a random cow',
   })
   .boolean(['b', 'd', 'g', 'p', 's', 't', 'w', 'y', 'n', 'h', 'r', 'l'])
   .help()
-  .alias('h', 'help');
+  .alias('h', 'help')
+  .alias('r', 'random')
 
 const argv = yargs.argv;
 
