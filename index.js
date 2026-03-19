@@ -135,8 +135,7 @@ function doIt (options, sayAloud) {
 	var cowFile;
 
 	if (options.r) {
-		var cowsList = cows.listSync();
-		cowFile = cowsList[Math.floor(Math.random() * cowsList.length)];
+		cowFile = cows.getRandomCow();
 
 		if (options.verbose) {
 			console.log(`Using random cow: ${cowFile}`);
