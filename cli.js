@@ -55,6 +55,12 @@ If the program is invoked as cowthink then the cow will think its message instea
 
 const argv = yargs.argv;
 
+if (argv.r && argv.f !== 'default') {
+  console.error("Error: Cannot use --random (-r) with -f");
+  process.exit(1);
+}
+
+
 if (argv.l) {
   listCows();
 } else if (argv._.length) {
